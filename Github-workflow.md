@@ -20,6 +20,6 @@
 4. Create pull request on github comparing branch to develop
 5. Code review and merge to develop
 
-Ideally `master` is used for any finished product that you would be willing to show people while `develop` is used for any working features that may not quite be ready or haven't been full tested.
+Ideally the branch `master` is used for any finished product that you would be willing to show people while `develop` is used for any working features that may not quite be ready or haven't been full tested.
 
 So any new features go from `feature-branch` -> `develop` -> `master` 
